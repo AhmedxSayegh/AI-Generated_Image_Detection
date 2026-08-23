@@ -353,6 +353,11 @@ cross-cell name-resolution checks, and producing the before/after table above.
 
 ## 9. Running it
 
+
+you can skip all the below and just run the note4book runningtheproject.ipnyb and you can teste it Or you go to our website ->https://deepfake-detector-website.vercel.app/
+
+
+
 ```bash
 conda create -n fakereasoning python=3.11 -y && conda activate fakereasoning
 pip install "torch==2.7.*" torchvision --index-url https://download.pytorch.org/whl/cu126
