@@ -374,6 +374,10 @@ the pinned installs will not pull in for themselves.
 Then set `INSTALL = False` in §1, point `PROJECT_ROOT` at a volume with ~30 GB, and
 **smoke-test before committing to a real run** — §6 has a four-value recipe that
 exercises every code path in about five minutes.
+checkpoints  links in kaggle 2 different fine-tune checkpoints you can try anyone 
+
+https://www.kaggle.com/datasets/ii8jxx/fine-tune-checkpoint
+https://www.kaggle.com/datasets/ii8jxx/fine-tune-better-then-base-by-2-5
 
 ### What to watch
 
